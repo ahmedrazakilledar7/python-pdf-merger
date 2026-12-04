@@ -1,0 +1,7 @@
+___pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+Final.pdf
